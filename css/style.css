@@ -1,0 +1,19 @@
+@import"/css/global/header.css";
+@import"/css/utilidades/tipografia.css";
+@import"/css/utilidades/cores.css";
+
+@import"/css/global/global.css";
+
+/* Home */
+@import"/css/home/introducao.css";
+@import"/css/home/tecnologia.css";
+
+/* ultilidade */
+@import"/css/utilidades/componenetes.css";
+@import"/css/utilidades/tipografia.css";
+
+/* Bicicletas */
+@import"/css/bicicletas/bicicleras-listas.css"
+
+
+
